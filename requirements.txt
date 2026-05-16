@@ -1,0 +1,54 @@
+# Langgraph
+langgraph
+
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+
+# OpenAI Integration
+langchain-openai
+openai
+
+# Anthropic Integration
+langchain-anthropic
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Ollama Integration
+langchain-ollama
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+# Pdf Loader
+pypdf
+
+# search engines
+duckduckgo-search
+
+# Checkpointers 
+langgraph-checkpoint-sqlite
+
+# UI
+streamlit
+
+# transformers
+sentence-transformers
+
+# vectorstores
+faiss-cpu
+
+# mcp
+langchain-mcp-adapters
